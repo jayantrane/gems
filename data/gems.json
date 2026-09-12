@@ -93,6 +93,28 @@
         "books",
         "programming"
       ]
+    },
+    {
+      "seq": 9,
+      "added": "2026-09-12T18:19:20Z",
+      "updated": "2026-09-12T18:19:46Z",
+      "title": "How to Grow Past Senior Engineer",
+      "url": "https://newsletter.eng-leadership.com/p/how-to-grow-past-senior-engineer",
+      "tags": [
+        "career",
+        "leadership"
+      ]
+    },
+    {
+      "seq": 10,
+      "added": "2026-09-12T18:20:22Z",
+      "updated": "2026-09-12T18:20:22Z",
+      "title": "Wisdom isn\u2019t hard to find, it\u2019s hard to receive",
+      "url": "https://yewjin.substack.com/p/wisdom-isnt-hard-to-find-its-hard",
+      "tags": [
+        "personal-growth",
+        "wisdom"
+      ]
     }
   ]
 }
