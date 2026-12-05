@@ -127,6 +127,18 @@
         "growth",
         "goal"
       ]
+    },
+    {
+      "seq": 12,
+      "added": "2026-12-05T10:08:08Z",
+      "updated": "2026-12-05T10:08:08Z",
+      "title": "What are my values?",
+      "url": "https://sharif.io/values",
+      "tags": [
+        "goal",
+        "wisdom",
+        "career"
+      ]
     }
   ]
 }
